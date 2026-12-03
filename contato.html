@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#211e1b" name="theme-color"/>
+  <meta content="Endereço, horário de funcionamento, WhatsApp e Instagram da Mil Yum Burguer." name="description"/>
+  <title>Contato | Mil Yum Burguer</title>
+  <link href="assets/style.css" rel="stylesheet"/>
+ </head>
+ <body class="page-dark">
+  <div class="topbar">
+   🍔 FEITO COM CARINHO, SERVIDO COM MUITO SABOR!
+  </div>
+  <header>
+   <div class="container nav">
+    <a class="brand" href="index.html">
+     <img alt="Logo Mil Yum Burguer" src="assets/logo-mil-yum.png"/>
+     <span>
+      MIL YUM
+      <small>
+       BURGUER
+      </small>
+     </span>
+    </a>
+    <nav class="navlinks" id="navlinks">
+     <a href="index.html">
+      Início
+     </a>
+     <a href="cardapio.html">
+      Cardápio
+     </a>
+     <a href="sobre.html">
+      Nossa história
+     </a>
+     <a href="galeria.html">
+      Galeria
+     </a>
+     <a aria-current="page" class="active" href="contato.html">
+      Contato
+     </a>
+    </nav>
+    <div class="nav-actions">
+     <button class="cart-button" id="cartOpen">
+      🛒 Pedido
+      <span class="cart-count" id="cartCount">
+       0
+      </span>
+     </button>
+     <a class="btn btn-yellow" href="cardapio.html">
+      Ver cardápio
+     </a>
+     <button aria-label="Abrir menu" class="menu-toggle" id="menuToggle">
+      ☰
+     </button>
+    </div>
+   </div>
+  </header>
+  <main>
+   <section class="contact" id="contato">
+    <div class="container">
+     <div class="section-head">
+      <div class="kicker">
+       Estamos esperando por você
+      </div>
+      <h2>
+       Vamos viver esse momento?
+      </h2>
+      <p>
+       Faça seu pedido, tire suas dúvidas ou venha conhecer nosso espaço.
+      </p>
+     </div>
+     <div class="contact-grid">
+      <div class="contact-card">
+       <div class="icon">
+        📍
+       </div>
+       <h3>
+        Onde estamos
+       </h3>
+       <p>
+        Adicione aqui o endereço completo da Mil Yum Burguer.
+       </p>
+      </div>
+      <div class="contact-card">
+       <div class="icon">
+        ⏰
+       </div>
+       <h3>
+        Horário de funcionamento
+       </h3>
+       <p>
+        Informe aqui os dias e horários de atendimento.
+       </p>
+      </div>
+      <div class="contact-card">
+       <div class="icon">
+        💬
+       </div>
+       <h3>
+        Fale com a gente
+       </h3>
+       <p>
+        WhatsApp:
+        <a href="#" id="whatsLink">
+         Adicionar número de contato
+        </a>
+        <br/>
+        Instagram:
+        <a href="#" id="instaLink">
+         @milyumburguer
+        </a>
+       </p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="final-cta">
+    <div class="container">
+     <h2>
+      Mais que um hambúrguer, um lugar para viver momentos.
+     </h2>
+     <p>
+      Já escolheu o seu lanche? A gente cuida do resto.
+     </p>
+     <a class="btn btn-red" href="cardapio.html">
+      Escolher meu lanche 🍔
+     </a>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="container footer-row">
+    <div class="footer-brand">
+     MIL YUM BURGUER
+    </div>
+    <div>
+     ©
+     <span id="year">
+     </span>
+     Mil Yum Burguer. Todos os direitos reservados.
+    </div>
+    <div>
+     Feito para compartilhar bons momentos. ❤️
+    </div>
+   </div>
+  </footer>
+  <aside aria-label="Carrinho de compras" class="cart-panel" id="cartPanel">
+   <div class="cart-head">
+    <h3>
+     Seu pedido 🛒
+    </h3>
+    <button aria-label="Fechar" class="close" id="cartClose">
+     &times;
+    </button>
+   </div>
+   <div class="cart-items" id="cartItems">
+    <div class="empty">
+     Seu carrinho está vazio.
+    </div>
+   </div>
+   <div class="cart-total">
+    <span>
+     Total
+    </span>
+    <span id="cartTotal">
+     R$ 0,00
+    </span>
+   </div>
+   <button class="btn btn-red checkout" id="checkout">
+    Enviar pedido pelo WhatsApp
+   </button>
+   <p style="font-size:.75rem;color:#625a52;line-height:1.5">
+    O pedido será enviado para o WhatsApp configurado pelo estabelecimento. Confirme disponibilidade e valores com a equipe.
+   </p>
+  </aside>
+  <div class="toast" id="toast">
+   Adicionado ao pedido!
+  </div>
+  <script src="assets/script.js">
+  </script>
+ </body>
+</html>

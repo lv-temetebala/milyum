@@ -1,0 +1,74 @@
+MIL YUM BURGUER — SITE
+
+ESTRUTURA
+O site agora é dividido em uma página por seção:
+- index.html: página inicial (boas-vindas, destaques e chamada para o cardápio).
+- cardapio.html: cardápio completo, com filtros por categoria e pedido.
+- sobre.html: nossa história e valores.
+- galeria.html: fotos de lanches e do espaço.
+- contato.html: endereço, horário e canais de contato.
+
+Arquivos compartilhados por todas as páginas:
+- assets/style.css: todo o visual do site (cores, layout, responsividade).
+- assets/script.js: cardápio, carrinho e pedido pelo WhatsApp.
+- assets/logo-mil-yum.png: logo oficial utilizada no site.
+- images/fachada-fundo.webp: foto da fachada desfocada e escurecida, usada como
+  fundo fixo de todas as páginas.
+- images/gostinho-de-yum.webp: foto usada no selo tracejado da promoção, na página inicial.
+- images/cardapio/: fotos de cada produto do cardápio (WebP, já otimizadas para a web).
+- cardapio/: fotos originais em PNG, guardadas sem alteração. Não são usadas pelo site.
+
+O cabeçalho, o rodapé e o carrinho lateral se repetem em todas as páginas. Ao criar
+uma página nova, copie um dos arquivos existentes e troque apenas o conteúdo da
+tag <main>, o <title> e a classe "active" do menu. Use <body class="page-dark">
+para que os textos fiquem claros sobre o fundo escuro.
+
+FUNDO DAS PÁGINAS
+Todas as páginas usam a foto da fachada como fundo fixo, com a mesma camada escura
+da página inicial. A imagem já vem desfocada e escurecida (images/fachada-fundo.webp,
+cerca de 17 KB), o que evita que o letreiro da parede brigue com os títulos e mantém
+o site leve. Para trocar o fundo, substitua esse arquivo por outra imagem
+(de preferência 1920 x 1080). Se quiser a foto nítida, use em assets/style.css:
+background:#211e1b url("../images/fachada-mil-yum.png") center/cover no-repeat;
+
+PROMOÇÃO "GOSTINHO DE YUM"
+O selo tracejado da página inicial usa a foto images/gostinho-de-yum.webp como fundo,
+com uma camada escura por cima para o texto continuar legível (regra .promo-stamp,
+em assets/style.css). Para trocar a foto, substitua esse arquivo mantendo o nome.
+
+CORES
+As cores ficam no topo de assets/style.css, em variáveis:
+- --red: #8a0e12 (vermelho escuro da marca, usado no topo, botões e detalhes)
+- --yellow: #f8bf19 (amarelo de destaque)
+- --dark: #211e1b (fundo escuro)
+- --brown: #8a4b24 (preços)
+Para trocar o vermelho, basta alterar --red. O preenchimento do selo da promoção
+usa um tom mais escuro fixo (#6f0a0f), logo abaixo da regra .promo-stamp.
+
+COMO ABRIR
+1. Extraia a pasta/arquivo ZIP.
+2. Abra a pasta mil_yum_burguer_site no Visual Studio Code.
+3. Abra o arquivo index.html.
+4. Para visualizar, clique com o botão direito no index.html e escolha "Open with Live Server"
+   (se a extensão Live Server estiver instalada), ou abra o index.html no navegador.
+
+IMPORTANTE
+A logo fica em um arquivo separado para evitar uma linha gigantesca de código.
+Para alterar a logo, substitua assets/logo-mil-yum.png mantendo o mesmo nome.
+
+FOTOS DOS PRODUTOS
+Cada item do cardápio usa uma foto de images/cardapio/. Para trocar a foto de um
+produto, substitua o arquivo correspondente mantendo o mesmo nome (ex.:
+images/cardapio/yum-bacon.webp). O ideal é usar imagem no formato 4:3
+(por exemplo 960 x 720 pixels), pois os cards recortam nesse formato.
+A lista de produtos com o caminho de cada foto está em assets/script.js,
+na constante "products".
+
+PEDIDOS
+O carrinho fica salvo no navegador (localStorage), então o pedido continua montado
+ao trocar de página. Para ativar os pedidos por WhatsApp, abra assets/script.js e procure por:
+const WHATSAPP_NUMBER = "55DDDNUMEROAQUI";
+Substitua pelo número real com DDI + DDD, somente números. Exemplo de formato: 5531999999999.
+
+Os preços, produtos e informações de contato também podem ser editados em assets/script.js
+(produtos e WhatsApp) e nas páginas correspondentes (endereço, horários, textos).
